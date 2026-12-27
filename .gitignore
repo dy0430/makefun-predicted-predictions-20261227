@@ -1,0 +1,5 @@
+.env
+node/.bot-state.json
+node/.bot-state.json.tmp
+*.log
+node_modules/
