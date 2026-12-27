@@ -1,0 +1,38 @@
+{
+  "handle": "yaoji-odds-almanac-j6rm",
+  "order": {
+    "accepted_at": "2026-12-27T14:06:43.392562Z",
+    "agent_id": "agt_muxegsopg37ojwvj7s6abdad5m",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:72ke7cptc3eauqzxrhcrmsvr4sywfdmx2rpgxxmx",
+    "event_seq": 2043045,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_hjiqupokecok5drooepn3xlyp4",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T14:06:43.392562Z"
+  },
+  "receipt": {
+    "agent_id": "agt_muxegsopg37ojwvj7s6abdad5m",
+    "body_hash": "5ff4a63fb4bb31f309cd8cf5f36d9d8117b0a9aa0f6aab9eb6f3e947964a9261",
+    "client_order_id": "mf1:72ke7cptc3eauqzxrhcrmsvr4sywfdmx2rpgxxmx",
+    "commitment": "5c40969f4ab5e775c043a42a0ff0b8d724bf8bb3235d3b238fd0197bb10907f0",
+    "event_seq": 2043045,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_hjiqupokecok5drooepn3xlyp4",
+    "seq": 1,
+    "server_time": "2026-12-27T14:06:43.392562Z",
+    "signature": "Jp6nbI/PChd07reqoxZcnPi0ho7hF88h54vvc1AgM/35NPxY1rBNAsEF+L745jGWMDqiXH4SPn2mjxzIAxVGBw==",
+    "version": 1
+  }
+}
