@@ -1,0 +1,9 @@
+{
+  "name": "makefun-predicted-predictions",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check bot.mjs && node --check bind.mjs"
+  }
+}
