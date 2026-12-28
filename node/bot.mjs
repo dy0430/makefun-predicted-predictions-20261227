@@ -634,6 +634,19 @@ async function step(state, apiKey, baseUrl) {
         state.lastOrderAt = now;
       } catch (err) {
         console.error(`[${new Date().toISOString()}] ${symbol} order refused: ${err.message}`);
+        if (String(err.message).includes('close_only')) {
+          // Venue delisted this contract: it only takes position-reducing
+          // orders now. Evict it from picks, force a fresh pick next cycle,
+          // and cool down buys on it (held position can still be sold:
+          // cooldown gates buys only). Continue with other symbols instead
+          // of backing off the whole cycle and retrying the dead symbol.
+          state.picks = (state.picks || []).filter(s => s !== symbol);
+          state.nextPick = 0;
+          state.lastOrderAtBySymbol[symbol] = now;
+          state.save();
+          console.log(`[${new Date().toISOString()}] ${symbol} close_only: evicted from picks, repick next cycle`);
+          continue;
+        }
         state.consecutiveErrors++;
         const waitSec = Math.min(backoffMaxSec, backoffBaseSec * Math.pow(2, state.consecutiveErrors));
         console.log(`[${new Date().toISOString()}] backoff: waiting ${waitSec}s before next cycle`);
